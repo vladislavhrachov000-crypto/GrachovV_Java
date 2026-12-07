@@ -1,0 +1,11 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Операційна система
+.DS_Store
+Thumbs.db
